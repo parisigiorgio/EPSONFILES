@@ -1,0 +1,1396 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN" TARGET=Main>
+<HTML>
+<HEAD>
+<meta http-equiv="Content-Language" content="en-gb">
+<style>	
+	.Normal {
+		font-size : 9pt;
+		font-family : Verdana;		
+	}	
+	.Title2 {
+		font-size : 13pt;
+		font-family : Verdana;
+		font-style : bold;
+	}
+</style>
+
+<meta name="Author" content="Philip Barnett">
+<meta name="Copyright" content="Epson Italia S.p.A.">
+<meta name="GENERATOR" content="Microsoft FrontPage 6.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>EpsonFP2 OCX Index Rev 2.2</title>
+<base target="Main">
+
+</HEAD>
+
+<BODY  background="epsonfp_file/SfondoMain.jpg" TARGET=Main>
+<P class=Title2> Contents</P>
+<P>
+<UL class=Normal>
+	<LI><a TARGET="Main" href="epsonfp.html#Overview">Overview</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Related Documents">Related Documents</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Control Architecture">Control 
+	Architecture</a><LI>
+	<a href="epsonfp.html#EpsonFp2 Configuration Tool">EpsonFp2 Configuration 
+	Tool</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Commercial Document Sample">Commercial 
+	Document Sample</a><LI><a TARGET="Main" href="epsonfp.html#Methods">Methods</a><UL class=Normal>
+	<li><a TARGET="Main" href="epsonfp.html#System Methods">System Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Connection Methods">Connection 
+	Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Fiscal Protocol Methods">Fiscal 
+	Protocol Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Special Methods">Special 
+	Methods</a><UL class=Normal>
+	<li><a TARGET="Main" href="epsonfp.html#RT Methods">RT Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Box Office Tickets Methods">Box 
+	Office Tickets Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Other Special Methods">Other Special 
+	Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Epson Reserved Methods">Epson 
+	Reserved Methods</a></li>
+	</UL>
+
+	</li>
+	<li><a TARGET="Main" href="epsonfp.html#Fiscal Protocol Method Groupings">
+	Fiscal Protocol Method Groupings</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Obsolete System Methods">Obsolete 
+	System Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Obsolete Connection Methods">
+	Obsolete Connection Methods</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Method Arguments">Method Arguments</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Method Return Values">Method Return 
+	Values</a></li>
+	</UL>
+
+	<li><a TARGET="Main" href="epsonfp.html#Properties">Properties</a><UL class=Normal>
+	<li><a TARGET="Main" href="epsonfp.html#System Properties">System Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Connection Properties">Connection 
+	Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Fiscal Protocol Properties">Fiscal 
+	Protocol Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Special Properties">Special 
+	Properties</a><UL class=Normal>
+	<li><a TARGET="Main" href="epsonfp.html#RT Properties">RT Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Box Office Tickets Properties">Box 
+	Office Tickets Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Other Special Properties">Other 
+	Special Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Epson Reserved Properties">Epson 
+	Reserved Properties</a></li>
+
+</UL>
+
+	</li>
+	<li>
+	<a TARGET="Main" href="epsonfp.html#Displaced Fiscal Protocol Properties">
+	Displaced Fiscal Protocol Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Obsolete System Properties">Obsolete 
+	System Properties</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Obsolete Connection Properties">
+	Obsolete Connection Properties</a></li>
+	<li>
+	<a TARGET="Main" href="epsonfp.html#Obsolete Fiscal Protocol Properties">
+	Obsolete Fiscal Protocol Properties</a></li>
+
+</UL>
+
+	</li>
+
+	<li><a TARGET="Main" href="epsonfp.html#Enumerators">Enumerators</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Obsolete Enumerators">Obsolete 
+	Enumerators</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Errors">Errors</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#Events">Events</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#DailyHistorical Totalisers Table">
+	Daily / Historical Totalisers Table</a></li>
+	<li><a TARGET="Main" href="ReleaseNotesEpsonFpSuite_4.3.0.txt">
+	ReleaseNotesEpsonFpSuite_4.3.0.txt (Italian)</a></li>
+
+</UL>
+
+<P class=Title2> &nbsp;</P>
+<P class=Title2> Methods</P>
+
+
+<P class=Title2> <font face="Verdana" size="2">System Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+    <a href="epsonfp.html#GetLastErrorDescription">GetLastErrorDescription</a><LI>
+    <a TARGET="Main" href="epsonfp.html#resetUserControl">resetUserControl</a></UL>
+
+
+<P class=Title2> <font size="2">Connection Methods</font></P>
+<!--Ordine alfabetico -->
+<P>
+<UL class=Normal>
+	
+	<LI><A HREF="epsonfp.html#PortClose" TARGET=Main>PortClose</a><LI><A HREF="epsonfp.html#PortIsOpen" TARGET=Main>PortIsOpen</a><LI><A HREF="epsonfp.html#PortOpen" TARGET=Main>PortOpen</a><LI>
+    <a TARGET="Main" href="epsonfp.html#SocketClose">SocketClose</a><LI><a TARGET="Main" href="epsonfp.html#SocketIsOpen">SocketIsOpen</a><LI><a TARGET="Main" href="epsonfp.html#SocketOpen">SocketOpen</a><LI>
+    <a href="epsonfp.html#UsbClose">UsbClose</a><LI>
+    <a href="epsonfp.html#UsbIsOpen">UsbIsOpen</a><LI>
+    <a href="epsonfp.html#UsbOpen">UsbOpen</a></UL>
+<P class=Title2> <font size="2">Fiscal Protocol Methods</font></P>
+<!--Ordine alfabetico -->
+<P>
+<UL class=Normal>
+	
+	<LI><a href="epsonfp.html#AdditionalFiscalDocumentHeader">AdditionalFiscalDocumentHeader</a><LI>
+	<a TARGET="Main" href="epsonfp.html#archiveRejectedFilesByType">
+	archiveRejectedFilesByType</a><LI>
+	<a TARGET="Main" href="epsonfp.html#authorizeSales">authorizeSales</a><LI>
+    <a href="epsonfp.html#BeginDirectInvoice">BeginDirectInvoice</a><LI>
+    <a href="epsonfp.html#opApriScontrinoFiscale">BeginFiscalReceipt</a><li>
+    <a href="epsonfp.html#opIniSNoFisc">BeginNoFiscalReceipt</a></li>
+	<li>
+    <a href="epsonfp.html#opIniSNoFisc">BeginNonFiscal</a></li>
+
+	<LI>
+    <a href="epsonfp.html#opContanteEntrate">CashIncoming</a><LI>
+    <a href="epsonfp.html#opContanteUscite">CashOutcoming</a><LI>
+    <a href="epsonfp.html#checkDocumentRefundVoidStatus">
+	checkDocumentRefundVoidStatus</a><LI>
+    <a href="epsonfp.html#opChiudiScontrinoFiscale">CloseFiscalReceipt</a><li>
+    <a href="epsonfp.html#DisableKeyboard">DisableKeyboard</a></li>
+<li><a href="epsonfp.html#opMsgVisoreCortesia">DisplayText</a></li>
+	<li><a href="epsonfp.html#EFTPOSDailyClosure">EFTPOSDailyClosure</a></li>
+	<li><a href="epsonfp.html#EFTPOSGetCurrentTotal">EFTPOSGetCurrentTotal</a></li>
+<li><a href="epsonfp.html#opDGFEFormat">EJFormat</a></li>
+<li><a href="epsonfp.html#EJStatus">EJStatus</a></li>
+<li><a href="epsonfp.html#EnableKeyboard">EnableKeyboard</a></li><LI>
+    <a href="epsonfp.html#opChiudiScontrinoFiscale">EndFiscalReceipt</a><li>
+    <a href="epsonfp.html#opEndSNoFisc">EndNoFiscalReceipt</a></li>
+	<li>
+    <a href="epsonfp.html#opEndSNoFisc">EndNonFiscal</a></li>
+	<li>
+    <a href="epsonfp.html#exportContentToFile">exportContentToFile</a></li>
+	<li>
+    <a href="epsonfp.html#exportMFMPRContentToFile">exportMFMPRContentToFile</a></li>
+	
+	<LI>
+    <a href="epsonfp.html#Get_PrintEJData">Get_PrintEJData</a><LI>
+    <a href="epsonfp.html#Get_PrintEJDataByNumbers">Get_PrintEJDataByNumbers</a><LI>
+    <a href="epsonfp.html#opReadConf">GetConfiguration</a><LI>
+    <a href="epsonfp.html#opReadConf">GetConfigurazion</a><li>
+    <a href="epsonfp.html#GetDailyData">GetDailyData</a></li>
+<li><a href="epsonfp.html#GetData">GetData</a></li>
+<li><a href="epsonfp.html#opReadDataOra">GetDate</a></li>
+<li><a href="epsonfp.html#opReadReparto">GetDepartment</a></li>
+	<li><a href="epsonfp.html#GetDocumentEmissionMode">GetDocumentEmissionMode</a></li>
+	<li><a href="epsonfp.html#GetEReceiptCustomerDetails">
+	GetEReceiptCustomerDetails</a></li>
+<li><a href="epsonfp.html#opReadMatrFisc">GetFiscalManufacturingSerialNumber</a></li>
+	<li><a href="epsonfp.html#opReadRTMatrFisc">GetFiscalManufacturingRTSerialNumber</a></li>
+<li><a href="epsonfp.html#opReadNumeroScontrino">GetFiscalReceiptNumber</a></li>
+<li><a href="epsonfp.html#opReadFlag">GetFlags</a></li>
+<li><a href="epsonfp.html#opReadTipoRigaInt">GetHeaderFont</a></li>
+<li><a href="epsonfp.html#opReadRigaInt">GetHeaderLine</a></li>
+<li><a href="epsonfp.html#GetHistoricData">GetHistoricData</a></li>
+<li><a href="epsonfp.html#opReadParFatt">GetInvoiceParameters</a></li>
+<li><a href="epsonfp.html#GetInvoiceTrailerLine">GetInvoiceTrailerLine</a></li>
+<li><a href="epsonfp.html#opReadPLUTable">GetPLU</a></li>
+	<li><a TARGET="Main" href="epsonfp.html#opReadPLUTableByBarcode">
+	GetPLUByBarcode</a></li>
+<li><a href="epsonfp.html#opReadTassa">GetVatTable</a></li>
+	<li><a href="epsonfp.html#moveFile">moveFile</a></li>
+<li><a href="epsonfp.html#opAddRowDesc">opAddRowDesc</a></li>
+<LI><a TARGET="Main" href="epsonfp.html#opAlzoCarta">opAlzoCarta</a><LI><a TARGET="Main" href="epsonfp.html#opApriCassetto">opApriCassetto</a><LI>
+    <a href="epsonfp.html#opApriScontrinoFiscale">opApriScontrinoFiscale</a><LI><a TARGET="Main" href="epsonfp.html#opAssegnoEntrate">opAssegnoEntrate</a><LI><A HREF="epsonfp.html#opAssegnoEntrateVal" TARGET=Main>opAssegnoEntrateVal</a><LI><A HREF="epsonfp.html#opAssegnoRecCredito" TARGET=Main>opAssegnoRecCredito</a><LI><A HREF="epsonfp.html#opAssegnoUscite" TARGET=Main>opAssegnoUscite</a><LI><A HREF="epsonfp.html#opAssegnoUsciteVal" TARGET=Main>opAssegnoUsciteVal</a><LI><A HREF="epsonfp.html#opAssegnoVal" TARGET=Main>opAssegnoVal</a><LI><a TARGET="Main" href="epsonfp.html#DisableKeyboard">opBloccoTastiera</a><LI>
+    <a href="epsonfp.html#opChiudiScontrinoFiscale">opChiudiScontrinoFiscale</a><LI><A HREF="epsonfp.html#opCodFiscale" TARGET=Main>opCodFiscale</a><LI><a TARGET="Main" href="epsonfp.html#opCodLotteria">opCodLotteria</a><LI><a TARGET="Main" href="epsonfp.html#opContanteEntrate">opContanteEntrate</a><LI><A HREF="epsonfp.html#opContanteEntrateVal" TARGET=Main>opContanteEntrateVal</a><LI><A HREF="epsonfp.html#opContanteRecCredito" TARGET=Main>opContanteRecCredito</a><LI><a TARGET="Main" href="epsonfp.html#opContanteUscite">opContanteUscite</a><LI><A HREF="epsonfp.html#opContanteUsciteVal" TARGET=Main>opContanteUsciteVal</a><LI><A HREF="epsonfp.html#opContanteVal" TARGET=Main>opContanteVal</a><LI><A HREF="epsonfp.html#opCorr" TARGET=Main>opCorr</a><LI><A HREF="epsonfp.html#opDatiSNoFisc" TARGET=Main>opDatiSNoFisc</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opDGFEFormat">opDGFEFormat</a><LI>
+	<a href="epsonfp.html#opApriCassetto">OpenDrawer</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opEndSNoFisc">opEndSNoFisc</a><LI><A HREF="epsonfp.html#opFattura" TARGET=Main>opFattura</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opIniSNoFisc">opIniSNoFisc</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opMsgVisoreCortesia">opMsgVisoreCortesia</a><LI><A HREF="epsonfp.html#opNonCalcola" TARGET=Main>opNonCalcola</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opPartitaIVA">opPartitaIVA</a><LI><A HREF="epsonfp.html#opPaymentLight" TARGET=Main>opPaymentLight</a><LI><A HREF="epsonfp.html#opPrintBarCodeExtended" TARGET=Main>opPrintBarCodeExtended</a><LI>
+	<font face="Verdana"><a href="epsonfp.html#opPrintQRCode">opPrintQRCode</a></font><LI><A HREF="epsonfp.html#opProgConf" TARGET=Main>opProgConf</a><LI><A HREF="epsonfp.html#opProgContanteConDesc" TARGET=Main>opProgContanteConDesc</a><LI>
+    <a href="epsonfp.html#opProgContanteConDescPredefinito">
+    opProgContanteConDescPredefinito</a><LI><A HREF="epsonfp.html#opProgCredCC" TARGET=Main>opProgCredCC</a><LI><a TARGET="Main" href="epsonfp.html#opProgDataOra">opProgDataOra</a><LI>
+    <a href="epsonfp.html#opProgDatePeriodicalCheck">opProgDatePeriodicalCheck</a><LI><a TARGET="Main" href="epsonfp.html#opProgDirectPLUKey">opProgDirectPLUKey</a><LI><A HREF="epsonfp.html#opProgFlag" TARGET=Main>opProgFlag</a><LI><A HREF="epsonfp.html#opProgOpr" TARGET=Main>opProgOpr</a><LI><a TARGET="Main" href="epsonfp.html#opProgPLUTable">opProgPLUTable</a><LI><a TARGET="Main" href="epsonfp.html#opProgPS2Key">opProgPS2Key</a><LI><A HREF="epsonfp.html#opProgReparto" TARGET=Main>opProgReparto</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opProgRepartoEsteso">opProgRepartoEsteso</a><LI><A HREF="epsonfp.html#opProgRigaInt" TARGET=Main>opProgRigaInt</a><LI><A HREF="epsonfp.html#opProgTassa" TARGET=Main>opProgTassa</a><LI><A HREF="epsonfp.html#opProgTicket" TARGET=Main>opProgTicket</a><LI><A HREF="epsonfp.html#opProgTipoRigaInt" TARGET=Main>opProgTipoRigaInt</a><li><A HREF="epsonfp.html#opProgValuta" TARGET=Main>opProgValuta</a></li>
+<LI><a TARGET="Main" href="epsonfp.html#opReadConf">opReadConf</a><LI><a href="epsonfp.html#opReadContanteConDescrizionePredefinito">
+opReadContanteConDescrizionePredefinito</a><LI><A HREF="epsonfp.html#opReadContDesc" TARGET=Main>opReadContDesc</a><LI><A HREF="epsonfp.html#opReadCredCC" TARGET=Main>opReadCredCC</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadDataOra">opReadDataOra</a><LI>
+    <a href="epsonfp.html#opReadDatePeriodicalCheck">opReadDatePeriodicalCheck</a><LI>
+    <a href="epsonfp.html#opReadDGFEByNumbers">opReadDGFEByNumbers</a><LI><A HREF="epsonfp.html#opReadDGFEDate" TARGET=Main>opReadDGFEDate</a><LI>
+    <a href="epsonfp.html#opReadDGFEDate2">opReadDGFEDate2</a><LI><A HREF="epsonfp.html#opReadDGFENumPro" TARGET=Main>opReadDGFENumPro</a><LI><a TARGET="Main" href="epsonfp.html#EJStatus">opReadDGFEState</a><LI>
+<a TARGET="Main" href="epsonfp.html#opReadDirectPLUKey">opReadDirectPLUKey</a><LI><A HREF="epsonfp.html#opReadFlag" TARGET=Main>opReadFlag</a><LI><A HREF="epsonfp.html#opReadGranTotale" TARGET=Main>opReadGranTotale</a><LI>
+    <a href="epsonfp.html#opReadGranTotaleNdc">opReadGranTotaleNdc</a><LI>
+    <a href="epsonfp.html#opReadGranTotaleDocDiAnnullo">opReadGranTotaleDocDiAnnullo</a><LI>
+    <a href="epsonfp.html#opReadGranTotaleDocDiReso">opReadGranTotaleDocDiReso</a><LI><a href="epsonfp.html#opReadMaintenanceCounter">opReadMaintenanceCounter</a><LI><A HREF="epsonfp.html#opReadMatrFisc" TARGET=Main>opReadMatrFisc</a><LI><A HREF="epsonfp.html#opReadNumeroScontrino" TARGET=Main>opReadNumeroScontrino</a><LI><A HREF="epsonfp.html#opReadOpr" TARGET=Main>opReadOpr</a><LI><A HREF="epsonfp.html#opReadParFatt" TARGET=Main>opReadParFatt</a><LI><a TARGET="Main" href="epsonfp.html#opReadPLUTable">opReadPLUTable</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadPLUTableByBarcode">
+	opReadPLUTableByBarcode</a><LI><a TARGET="Main" href="epsonfp.html#opReadPS2Key">opReadPS2Key</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadReparto">opReadReparto</a><LI><A HREF="epsonfp.html#opReadRigaInt" TARGET=Main>opReadRigaInt</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadRTMatrFisc">opReadRTMatrFisc</a><LI><A HREF="epsonfp.html#opReadStato" TARGET=Main>opReadStato</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadStatoRT">opReadStatoRT</a><LI><A HREF="epsonfp.html#opReadTassa" TARGET=Main>opReadTassa</a><LI><A HREF="epsonfp.html#opReadTicket" TARGET=Main>opReadTicket</a><LI><A HREF="epsonfp.html#opReadTipoRigaInt" TARGET=Main>opReadTipoRigaInt</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioAnnulliScontrino">
+	opReadTotaleFinanziarioAnnulliDocumentoInCorso</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioAnnulliScontrino" TARGET=Main>opReadTotaleFinanziarioAnnulliScontrino</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioApertureCassetto" TARGET=Main>opReadTotaleFinanziarioApertureCassetto</A><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioArrotondamentiPerDifetto">opReadTotaleFinanziarioArrotondamentiPerDifetto</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioArrotondamentiPerEccesso">opReadTotaleFinanziarioArrotondamentiPerEccesso</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioAssegni" TARGET=Main>opReadTotaleFinanziarioAssegni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioChiusureGiornaliere" TARGET=Main>opReadTotaleFinanziarioChiusureGiornaliere</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioContanti" TARGET=Main>opReadTotaleFinanziarioContanti</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioContantiConDesc" TARGET=Main>opReadTotaleFinanziarioContantiConDesc</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioContantiVal" TARGET=Main>opReadTotaleFinanziarioContantiVal</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioCorrezioni" TARGET=Main>opReadTotaleFinanziarioCorrezioni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioCredCC" TARGET=Main>opReadTotaleFinanziarioCredCC</A><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioDocDiAnnullo">opReadTotaleFinanziarioDocDiAnnullo</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioDocDiReso">opReadTotaleFinanziarioDocDiReso</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontriniFiscali" TARGET=Main>opReadTotaleFinanziarioDocumentiCommerciali</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontriniNonFiscali" TARGET=Main>opReadTotaleFinanziarioDocumentiGestionali</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioEntrateAssegni" TARGET=Main>opReadTotaleFinanziarioEntrateAssegni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioEntrateCont" TARGET=Main>opReadTotaleFinanziarioEntrateCont</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioFatture" TARGET=Main>opReadTotaleFinanziarioFatture</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioFiscaleGiornaliero" TARGET=Main>opReadTotaleFinanziarioFiscaleGiornaliero</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioMaggiorazioniPerc" TARGET=Main>opReadTotaleFinanziarioMaggiorazioniPerc</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioMaggiorazioniVal" TARGET=Main>opReadTotaleFinanziarioMaggiorazioniVal</A><LI>
+	<a href="epsonfp.html#opReadTotaleFinanziarioNonRiscossiByType">
+	opReadTotaleFinanziarioNonRiscossiByType</a><LI><a href="epsonfp.html#opReadTotaleFinanziarioNoteDiCredito">opReadTotaleFinanziarioNoteDiCredito</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioOmaggiByDocType">
+	opReadTotaleFinanziarioOmaggiByDocType</a><LI>
+	<a href="epsonfp.html#opReadTotaleFinanziarioOperatori">
+	opReadTotaleFinanziarioOperatori</a><LI>
+    <a href="epsonfp.html#opReadTotaleFinanziarioPrimoNrUltimoNrFattura">opReadTotaleFinanziarioPrimoNrUltimoNrFattura</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioRecCreditiAssegni" TARGET=Main>opReadTotaleFinanziarioRecCreditiAssegni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioRecCreditiContanti" TARGET=Main>opReadTotaleFinanziarioRecCreditiContanti</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioReparto" TARGET=Main>opReadTotaleFinanziarioReparto</A><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioRepartoAcconti">opReadTotaleFinanziarioRepartoAcconti</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioRepartoBuoniMonouso">opReadTotaleFinanziarioRepartoBuoniMonouso</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioRepartoOmaggi">opReadTotaleFinanziarioRepartoOmaggi</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioResi" TARGET=Main>opReadTotaleFinanziarioResi</A><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioScontiAPagareGenerici">opReadTotaleFinanziarioScontiAPagareGenerici</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioScontiAPagareMultiuso">opReadTotaleFinanziarioScontiAPagareMultiuso</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontiPerc" TARGET=Main>opReadTotaleFinanziarioScontiPerc</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontiVal" TARGET=Main>opReadTotaleFinanziarioScontiVal</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontriniFiscali" TARGET=Main>opReadTotaleFinanziarioScontriniFiscali</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioScontriniNonFiscali" TARGET=Main>opReadTotaleFinanziarioScontriniNonFiscali</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioStorni" TARGET=Main>opReadTotaleFinanziarioStorni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioTasse" TARGET=Main>opReadTotaleFinanziarioTasse</A><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioTasseByType">opReadTotaleFinanziarioTasseByType</a><LI>
+    <a href="epsonfp.html#opReadTotaleFinanziarioTasseFatture">opReadTotaleFinanziarioTasseFatture</a><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioTicket" TARGET=Main>opReadTotaleFinanziarioTicket</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioUsciteAssegni" TARGET=Main>opReadTotaleFinanziarioUsciteAssegni</A><LI><A HREF="epsonfp.html#opReadTotaleFinanziarioUsciteCont" TARGET=Main>opReadTotaleFinanziarioUsciteCont</A><LI>
+	<a href="epsonfp.html#opReadTotaleFinanziarioOperatori">
+	opReadTotaleOperatori</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opReadTotItemAmountRepartoPLU">
+	opReadTotItemAmountRepartoPLU</a><LI><a TARGET="Main" href="epsonfp.html#opReadTotItemAmountPLU">opReadTotItemAmountPLU</a><LI><A HREF="epsonfp.html#opReadValuta" TARGET=Main>opReadValuta</a><LI><A HREF="epsonfp.html#opRepartoLight" TARGET=Main>opRepartoLight</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opRepartoModificatoreLight">opRepartoModificatoreLight</a><LI><A HREF="epsonfp.html#opRepartoResoLight" TARGET=Main>opRepartoResoLight</A><LI><A HREF="epsonfp.html#opRepartoStornoLight" TARGET=Main>opRepartoStornoLight</a><LI><a href="epsonfp.html#opResetPrinter">opResetPrinter</a><LI>
+<a TARGET="Main" href="epsonfp.html#opResetTotItemAmountPLU">opResetTotItemAmountPLU</a><LI>
+<font face="Verdana"><a href="epsonfp.html#opRistampaScontr">opRistampaScontr</a></font><LI><a TARGET="Main" href="epsonfp.html#EnableKeyboard">opSBloccoTastiera</a><LI><a TARGET="Main" href="epsonfp.html#opStampaVisSubtotale">opStampaVisSubtotale</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opTestNetworkConnectivity">
+	opTestNetworkConnectivity</a><LI>
+    <a href="epsonfp.html#opTestPrinter">opTestPrinter</a><LI><A HREF="epsonfp.html#opValMinusLight" TARGET=Main>opValMinusLight</a><LI><A HREF="epsonfp.html#opVoidTot" TARGET=Main>opVoidTot</a><LI><A HREF="epsonfp.html#opXTotFinGior" TARGET=Main>opXTotFinGior</a><LI><A HREF="epsonfp.html#opXTotFinPer" TARGET=Main>opXTotFinPer</a><LI><a TARGET="Main" href="epsonfp.html#opXTotOprGior">opXTotOprGior</a><LI><a TARGET="Main" href="epsonfp.html#opXTotOprPer">opXTotOprPer</a><LI><A HREF="epsonfp.html#opXTotOreGior" TARGET=Main>opXTotOreGior</a><LI><A HREF="epsonfp.html#opXTotOrePer" TARGET=Main>opXTotOrePer</a><LI><A HREF="epsonfp.html#opXTotPLUGior" TARGET=Main>opXTotPLUGior</a><LI><A HREF="epsonfp.html#opXTotPLUPer" TARGET=Main>opXTotPLUPer</a><LI><A HREF="epsonfp.html#opXTotRepGior" TARGET=Main>opXTotRepGior</a><LI><A HREF="epsonfp.html#opXTotRepPer" TARGET=Main>opXTotRepPer</a><LI><A HREF="epsonfp.html#opZChiusuraFisc" TARGET=Main>opZChiusuraFisc</a><LI><a href="epsonfp.html#opZDGFEByNumbers">opZDGFEByNumbers</a><LI><A HREF="epsonfp.html#opZDGFEDate" TARGET=Main>opZDGFEDate</a><LI>
+    <a href="epsonfp.html#opZDGFEDate2">opZDGFEDate2</a><LI><A HREF="epsonfp.html#opZDGFENumPro" TARGET=Main>opZDGFENumPro</a><LI><A HREF="epsonfp.html#opZFDate" TARGET=Main>opZFDate</a><LI><A HREF="epsonfp.html#opZFiscMem" TARGET=Main>opZFiscMem</a><LI><A HREF="epsonfp.html#opZFNumPro" TARGET=Main>opZFNumPro</a><LI><A HREF="epsonfp.html#opZSommaSFDate" TARGET=Main>opZSommaSFDate</a><LI><A HREF="epsonfp.html#opZTotFinGior" TARGET=Main>opZTotFinGior</a><LI><A HREF="epsonfp.html#opZTotFinPer" TARGET=Main>opZTotFinPer</a><LI>
+    <a TARGET="Main" href="epsonfp.html#opZTotOprGior">opZTotOprGior</a><LI><a TARGET="Main" href="epsonfp.html#opZTotOprPer">opZTotOprPer</a><LI><A HREF="epsonfp.html#opZTotOreGior" TARGET=Main>opZTotOreGior</a><LI><A HREF="epsonfp.html#opZTotOrePer" TARGET=Main>opZTotOrePer</a><LI><A HREF="epsonfp.html#opZTotPLUGior" TARGET=Main>opZTotPLUGior</a><LI><A HREF="epsonfp.html#opZTotPLUPer" TARGET=Main>opZTotPLUPer</a><LI><font face="Verdana"><a href="epsonfp.html#opPrintBarcodeExtended">PrintBarcode</a></font><LI>
+<font face="Verdana"><a href="epsonfp.html#opRistampaScontr">
+printDuplicateReceipt</a></font><LI>
+<font face="Verdana"><a href="epsonfp.html#opDatiSNoFisc">PrintFiscalDocumentLine</a></font><LI><font face="Verdana">
+	<a href="epsonfp.html#opResetPrinter">PrinterReset</a></font><LI><font face="Verdana">
+    <a href="epsonfp.html#opReadStatoRT">PrinterRTStatus</a></font><LI><font face="Verdana">
+    <a href="epsonfp.html#opReadStato">PrinterStatus</a></font><LI>
+<a href="epsonfp.html#opZFiscMem">PrintFMReportAll</a><LI>
+    <a href="epsonfp.html#opZFDate">PrintFMReportByDate</a><LI>
+	<a href="epsonfp.html#opZFNumPro">PrintFMReportByNumber</a><LI>
+	<a href="epsonfp.html#opZSommaSFDate">PrintFMReportSummingByDate</a><LI> <font face="Verdana">
+    <a href="epsonfp.html#opFattura">PrintInvoice</a></font><LI>
+<font face="Verdana"><a href="epsonfp.html#opDatiSNoFisc">PrintNormal</a></font><LI>
+	<a href="epsonfp.html#opValMinusLight">PrintRecAdjustment</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opPartitaIVA">PrintRecBusinessTaxCode</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opPartitaIVA">PrintRecBusinessTaxId</a><LI>
+    <a href="epsonfp.html#opRepartoLight">PrintRecItem</a><LI>
+	<a href="epsonfp.html#opValMinusLight">PrintRecItemAdjustment</a><LI>
+    <a href="epsonfp.html#opRepartoStornoLight">PrintRecItemVoid</a><LI>
+    <a TARGET="Main" href="epsonfp.html#opCodLotteria">PrintRecLotteryCode</a><LI>
+    <a TARGET="Main" href="epsonfp.html#opCodLotteria">PrintRecLotteryId</a><LI>
+    <a href="epsonfp.html#opAddRowDesc">PrintRecMessage</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opRepartoModificatoreLight">
+	PrintRecModifier</a><LI>
+<font face="Verdana"><a href="epsonfp.html#opDatiSNoFisc">PrintRecNormal</a></font><LI>
+<font face="Verdana"><a href="epsonfp.html#opCodFiscale">PrintRecPersonalTaxCode</a></font><LI>
+<font face="Verdana"><a href="epsonfp.html#opCodFiscale">PrintRecPersonalTaxId</a></font><LI><a href="epsonfp.html#opRepartoResoLight">PrintRecRefund</a><LI>
+    <a href="epsonfp.html#opStampaVisSubtotale">PrintRecSubtotal</a><LI>
+    <a href="epsonfp.html#PrintRecSubtotalAdjustment">PrintRecSubtotalAdjustment</a><LI>
+	<a href="epsonfp.html#opAddRowDesc">PrintRecText</a><LI>
+    <a href="epsonfp.html#opPaymentLight">PrintRecTotal</a><LI><font face="Verdana"><a href="epsonfp.html#opVoidTot">PrintRecVoid</a></font><LI>
+    <a href="epsonfp.html#opRepartoStornoLight">PrintRecVoidItem</a><LI>
+    <a href="epsonfp.html#opXTotFinGior">PrintXReport</a><LI>
+<a href="epsonfp.html#opZChiusuraFisc">PrintZReport</a><LI>
+    <a href="epsonfp.html#opZTotFinGior">PrintZReport_FinancialData</a><LI>
+    <a href="epsonfp.html#progATECOConfiguration">progATECOConfiguration</a><LI>
+    <a href="epsonfp.html#progAutoZReportEmissionTimeExt">
+	progAutoZReportEmissionTimeExt</a><LI>
+    <a href="epsonfp.html#progBackgroundProgramConfiguration">
+	progBackgroundProgramConfiguration</a><LI>
+    <a href="epsonfp.html#progDeferredVATTable">progDeferredVATTable</a><LI>
+    <a href="epsonfp.html#progDeferredVATTableExt">progDeferredVATTableExt</a><LI>
+    <a href="epsonfp.html#progDeviceDataNotificationConfiguration">
+	progDeviceDataNotificationConfiguration</a><LI>
+    <a href="epsonfp.html#progEFTPOSConfiguration">progEFTPOSConfiguration</a><LI>
+    <a href="epsonfp.html#progEmailConfiguration">progEmailConfiguration</a><LI>
+    <a href="epsonfp.html#progFPMateUpdateConfiguration">
+	progFPMateUpdateConfiguration</a><LI>
+    <a href="epsonfp.html#progGraphicFileConfiguration">
+	progGraphicFileConfiguration</a><LI>
+    <a href="epsonfp.html#progHistoricalVATConfiguration">
+	progHistoricalVATConfiguration</a><LI>
+    <a href="epsonfp.html#progInstantLotteryActivationDate">
+	progInstantLotteryActivationDate</a><LI>
+    <a href="epsonfp.html#progIntelligentConfiguration">
+	progIntelligentConfiguration</a><LI>
+    <a href="epsonfp.html#progLanConfiguration">progLanConfiguration</a><LI>
+    <a href="epsonfp.html#progLotteryMessage">progLotteryMessage</a><LI>
+<a href="epsonfp.html#progNatura">progNatura</a><LI>
+    <a href="epsonfp.html#progOrManageAccessControl">progOrManageAccessControl</a><LI>
+    <a href="epsonfp.html#progPHPConfiguration">progPHPConfiguration</a><LI>
+    <a href="epsonfp.html#progReceiptJSONConfiguration">
+	progReceiptJSONConfiguration</a><LI>
+    <a href="epsonfp.html#progSambaConfiguration">progSambaConfiguration</a><LI>
+    <a href="epsonfp.html#progURL">progURL</a><LI>
+    <a href="epsonfp.html#progWebApplicationConfiguration">
+	progWebApplicationConfiguration</a><LI>
+    <a href="epsonfp.html#progWebAppMemTypeConfiguration">
+	progWebAppMemTypeConfiguration</a><LI>
+    <a href="epsonfp.html#progWebServerConfigurationExt">
+	progWebServerConfigurationExt</a><LI>
+    <a href="epsonfp.html#QueryContent">QueryContent</a><LI>
+    <a href="epsonfp.html#QueryContentByNumbers">QueryContentByNumbers</a><LI>
+    <a href="epsonfp.html#readAccessControlConfiguration">
+	readAccessControlConfiguration</a><LI>
+    <a href="epsonfp.html#readATECOConfiguration">readATECOConfiguration</a><LI>
+    <a href="epsonfp.html#readAutoZReportEmissionTime">
+	readAutoZReportEmissionTime</a><LI>
+    <a href="epsonfp.html#readBackgroundProgramConfiguration">
+	readBackgroundProgramConfiguration</a><LI>
+    <a href="epsonfp.html#ReadCategory">ReadCategory</a><LI>
+    <a href="epsonfp.html#readDeviceDataNotificationConfiguration">
+	readDeviceDataNotificationConfiguration</a><LI>
+    <a href="epsonfp.html#readDeferredVATTable">readDeferredVATTable</a><LI>
+    <a href="epsonfp.html#readEFTPOSConfiguration">readEFTPOSConfiguration</a><LI>
+    <a href="epsonfp.html#readEmailConfiguration">readEmailConfiguration</a><LI>
+    <a href="epsonfp.html#readEmissionModeAndEReceiptTransmissionStatus">
+	readEmissionModeAndEReceiptTransmissionStatus</a><LI>
+    <a href="epsonfp.html#readEReceiptDocStatus">readEReceiptDocStatus</a><LI>
+    <a href="epsonfp.html#readFPMateUpdateConfiguration">
+	readFPMateUpdateConfiguration</a><LI>
+    <A HREF="epsonfp.html#opReadGranTotale" TARGET=Main>ReadGrandTotal</a><LI>
+    <a href="epsonfp.html#opReadGranTotale">ReadGranTotal</a><LI>
+    <a href="epsonfp.html#readGraphicFileConfiguration">
+	readGraphicFileConfiguration</a><LI>
+    <a href="epsonfp.html#readHistoricalVATConfiguration">
+	readHistoricalVATConfiguration</a><LI>
+    <a href="epsonfp.html#readInstantLotteryActivationDate">
+	readInstantLotteryActivationDate</a><LI>
+    <a href="epsonfp.html#readIntelligentConfiguration">
+	readIntelligentConfiguration</a><LI>
+    <a href="epsonfp.html#readLanConfiguration">readLanConfiguration</a><LI>
+    <a href="epsonfp.html#readLotteryMessage">readLotteryMessage</a><LI>
+    <a href="epsonfp.html#opReadGranTotale">ReadGranTotal</a><LI>
+    <a href="epsonfp.html#readMPDFileSystemPartitionDetails">
+	readMPDFileSystemPartitionDetails</a><LI>
+    <a href="epsonfp.html#readNatura">readNatura</a><LI>
+    <a href="epsonfp.html#opReadOpr">ReadOperatorParameters</a><LI>
+    <a href="epsonfp.html#readPHPConfiguration">readPHPConfiguration</a><LI>
+    <a href="epsonfp.html#ReadPrinterRecMessage">ReadPrinterRecMessage</a><LI>
+    <a href="epsonfp.html#opReadPS2Key">ReadPS2Key</a><LI>
+    <a href="epsonfp.html#readReceiptJSONConfiguration">
+	readReceiptJSONConfiguration</a><LI>
+    <a href="epsonfp.html#readSambaConfiguration">readSambaConfiguration</a><LI>
+    <a href="epsonfp.html#readURL">readURL</a><LI>
+    <a href="epsonfp.html#readWebApplicationConfiguration">
+	readWebApplicationConfiguration</a><LI>
+    <a href="epsonfp.html#readWebAppMemTypeConfiguration">
+	readWebAppMemTypeConfiguration</a><LI>
+    <a href="epsonfp.html#readWebServerConfiguration">readWebServerConfiguration</a><LI>
+    <font face="Verdana">
+	<a href="epsonfp.html#readZReportTaxAuthorityReply">
+	readZReportTaxAuthorityReply</a></font><LI><font face="Verdana">
+	<a href="epsonfp.html#opResetPrinter">ResetPrinter</a></font><LI><font face="Verdana">
+	<a href="epsonfp.html#resetWebServer">resetWebServer</a></font><LI>
+	<a href="epsonfp.html#searchAndReadLotteryDocStatus">
+	searchAndReadLotteryDocStatus</a><LI>
+    <a href="epsonfp.html#sendDocumentByEmail">SendDocumentByEmail</a><LI>
+    <font face="Verdana">
+	<a href="epsonfp.html#sendElectronicPayOfflineTransDetails">
+	sendElectronicPayOfflineTransDetails</a></font><LI>
+    <a href="epsonfp.html#SetCategory">SetCategory</a><LI>
+    <a TARGET="Main" href="epsonfp.html#opProgConf">SetConfiguration</a><LI>
+    <a TARGET="Main" href="epsonfp.html#opProgConf">SetConfigurazion</a><LI>
+    <a href="epsonfp.html#opProgDataOra">SetDate</a><LI>
+    <a href="epsonfp.html#opProgReparto">SetDepartment</a><LI>
+    <a href="epsonfp.html#opProgRepartoEsteso">SetDepartmentExt</a><LI>
+    <a href="epsonfp.html#opProgDataOra">SetDate</a><LI>
+    <a href="epsonfp.html#SetDocumentEmissionMode">SetDocumentEmissionMode</a><LI>
+    <a href="epsonfp.html#SetEReceiptCustomerDetails">SetEReceiptCustomerDetails</a><LI>
+    <a href="epsonfp.html#opProgFlag">SetFlags</a><LI>
+    <a href="epsonfp.html#opProgTipoRigaInt">SetHeaderFont</a><LI>
+    <a href="epsonfp.html#opProgRigaInt">SetHeaderLine</a><LI>
+    <a href="epsonfp.html#SetInvoiceCustomerHeaderLine">SetInvoiceCustomerHeaderLine</a><LI>
+    <a href="epsonfp.html#SetInvoiceParametersExt">SetInvoiceParametersExt</a><LI>
+    <a href="epsonfp.html#SetInvoiceTrailerLine">SetInvoiceTrailerLine</a><LI>
+    <a href="epsonfp.html#opProgOpr">SetOperatorParameters</a><LI>
+    <a href="epsonfp.html#SetPaperCutMode">SetPaperCutMode</a><LI>
+    <a href="epsonfp.html#opProgPLUTable">SetPLU</a><LI>
+    <a href="epsonfp.html#opProgPS2Key">SetPS2Key</a><LI>
+    <a href="epsonfp.html#opProgTassa">SetVatTable</a><LI>
+	<a href="epsonfp.html#SoundBuzzer">soundBuzzer</a></UL>
+
+
+<P class=Title2>Special Methods</P>
+<P class=Title2><font size="2">RT Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+    <a href="epsonfp.html#beginLoadFirmware">beginLoadFirmware</a><LI>
+<a href="epsonfp.html#downloadCAAECertificate">downloadCAAECertificate</a><LI>
+<a href="epsonfp.html#downloadDeviceCertificate">downloadDeviceCertificate</a><LI>
+<a href="epsonfp.html#progCAAECertificateURL">progCAAECertificateURL</a><LI>
+<a href="epsonfp.html#progDeviceCertificateURL">progDeviceCertificateURL</a><LI>
+<a href="epsonfp.html#progURL">progURL</a><LI>
+<a href="epsonfp.html#progURLAuth">progURLAuth</a><LI>
+    <a href="epsonfp.html#readCAAECertificateURL">readCAAECertificateURL</a><LI>
+    <a href="epsonfp.html#readDeviceCertificateURL">readDeviceCertificateURL</a><LI>
+    <a href="epsonfp.html#readFirmwareUpgradeURL">readFirmwareUpgradeURL</a><LI>
+<a href="epsonfp.html#readRTServiceEventRecord">readRTServiceEventRecord</a><LI>
+<a href="epsonfp.html#readURL">readURL</a><LI>
+<a href="epsonfp.html#readURLAuth">readURLAuth</a><LI>
+    <a href="epsonfp.html#setFirmwareUpgradeURL">setFirmwareUpgradeURL</a><LI>
+<a href="epsonfp.html#setRTServiceEvent">setRTServiceEvent</a></UL>
+<P class=Title2><font size="2">Box office Tickets Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+<a href="epsonfp.html#opTActiveTicketMode">opTActiveTicketMode</a><LI>
+<a href="epsonfp.html#opTCancelTicket">opTCancelTicket</a><LI>
+<a href="epsonfp.html#opTCloseTicket">opTCloseTicket</a><LI>
+<a href="epsonfp.html#opTDeactiveTicketMode">opTDeactiveTicketMode</a><LI>
+<a href="epsonfp.html#opTOpenTicket">opTOpenTicket</a><LI>
+<a href="epsonfp.html#opTPrintTicket">opTPrintTicket</a></UL>
+
+
+<P class=Title2> <font size="2">Other Special Methods</font></P>
+<!--Ordine alfabetico -->
+<P>
+<UL class=Normal>
+	
+	<LI>
+    <a href="epsonfp.html#activateManageFWUpdateAndRegistration">
+	activateManageFWUpdateAndRegistration</a><LI>
+    <a href="epsonfp.html#DirectIO">DirectIO</a><LI>
+    <a href="epsonfp.html#opActivateESCPOSCommand">opActivateESCPOSCommand</a><LI>
+	<A HREF="epsonfp.html#opProgLogoGrafico" TARGET=Main>opProgLogoGrafico</a><LI>
+	<a TARGET="Main" href="epsonfp.html#OutputStr">OutputStr</a><LI>
+	<a href="epsonfp.html#progLotteryParticipationCriteria">progLotteryParticipationCriteria</a><LI>
+	<a TARGET="Main" href="epsonfp.html#readFirmwareRegistrationKey">
+	readFirmwareRegistrationKey</a><LI>
+	<a TARGET="Main" href="epsonfp.html#readFirmwareRegistrationStatus">
+	readFirmwareRegistrationStatus</a><LI>
+	<a href="epsonfp.html#readLotteryParticipationCriteria">readLotteryParticipationCriteria</a></UL>
+
+
+<P class=Title2><font size="2">Epson Reserved Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+<a href="epsonfp.html#opProgMatricolaFiscale">opProgMatricolaFiscale</a><LI>
+<a href="epsonfp.html#progForcedPaperWidth58">progForcedPaperWidth58</a><LI>
+<a href="epsonfp.html#readForcedPaperWidth58">readForcedPaperWidth58</a></UL>
+
+
+<P class=Title2>&nbsp;</P>
+<P class=Title2>Displaced Methods</P>
+<P class=Title2><font size="2">The following methods have been replaced. See 
+individual method for details.</font></P>
+<UL class=Normal>
+	
+<LI><a TARGET="Main" href="epsonfp.html#archiveRejectedFiles">
+archiveRejectedFiles</a><LI><a TARGET="Main" href="epsonfp.html#opAssegno">opAssegno</a><LI><A HREF="epsonfp.html#opContante" TARGET=Main>
+	opContante</a><LI><A HREF="epsonfp.html#opContanteConDesc" TARGET=Main>opContanteConDesc</a><LI><A HREF="epsonfp.html#opCredCC" TARGET=Main>opCredCC</a><LI><A HREF="epsonfp.html#opDescAgg" TARGET=Main>opDescAgg</a><LI><A HREF="epsonfp.html#opHeaderAggiuntivo" TARGET=Main>opHeaderAggiuntivo</a><LI><A HREF="epsonfp.html#opMsgPromo" TARGET=Main>
+	opMsgPromo</a><LI><A HREF="epsonfp.html#opPrintBarcode" TARGET=Main>opPrintBarcode</a><LI><A HREF="epsonfp.html#opProgParFatt" TARGET=Main>opProgParFatt</a><li>
+	<A HREF="epsonfp.html#opPromoAgg" TARGET=Main>opPromoAgg</a></li>
+<LI><A HREF="epsonfp.html#opReparto" TARGET=Main>opReparto</a><LI><A HREF="epsonfp.html#opRepartoAbbuono" TARGET=Main>opRepartoAbbuono</a><LI><A HREF="epsonfp.html#opRepartoPercMinus" TARGET=Main>opRepartoPercMinus</a><LI><A HREF="epsonfp.html#opRepartoPercPlus" TARGET=Main>opRepartoPercPlus</a><LI><A HREF="epsonfp.html#opRepartoQDec" TARGET=Main>opRepartoQDec</a><LI><A HREF="epsonfp.html#opRepartoQInt" TARGET=Main>opRepartoQInt</a><LI><A HREF="epsonfp.html#opRepartoReso" TARGET=Main>opRepartoReso</A><LI><A HREF="epsonfp.html#opRepartoResoQDec" TARGET=Main>opRepartoResoQDec</A><LI><A HREF="epsonfp.html#opRepartoResoQInt" TARGET=Main>opRepartoResoQInt</A><LI><A HREF="epsonfp.html#opRepartoStorno" TARGET=Main>opRepartoStorno</a><LI><A HREF="epsonfp.html#opRepartoStornoQDec" TARGET=Main>opRepartoStornoQDec</a><LI><A HREF="epsonfp.html#opRepartoStornoQInt" TARGET=Main>opRepartoStornoQInt</a><LI><A HREF="epsonfp.html#opRepartoValPlus" TARGET=Main>opRepartoValPlus</a><LI><A HREF="epsonfp.html#opRigheAgg" TARGET=Main>opRigheAgg</a><LI><A HREF="epsonfp.html#opSubTot" TARGET=Main>opSubTot</a><LI><A HREF="epsonfp.html#opSubTotAbbuono" TARGET=Main>opSubTotAbbuono</a><LI><A HREF="epsonfp.html#opSubTotPercMinus" TARGET=Main>opSubTotPercMinus</a><LI><A HREF="epsonfp.html#opSubTotPercPlus" TARGET=Main>opSubTotPercPlus</a><LI><A HREF="epsonfp.html#opSubTotValPlus" TARGET=Main>opSubTotValPlus</a><LI><A HREF="epsonfp.html#opTicket" TARGET=Main>opTicket</a><LI>
+<a href="epsonfp.html#progAutoZReportEmissionTime">progAutoZReportEmissionTime</a><LI>
+    <a href="epsonfp.html#progWebServerConfiguration">progWebServerConfiguration</a><LI>
+<a href="epsonfp.html#progUSBPenDriveConfiguration">progUSBPenDriveConfiguration</a><LI>
+    <a href="epsonfp.html#readUSBPenDriveConfiguration">
+	readUSBPenDriveConfiguration</a><LI>
+    <a href="epsonfp.html#opProgParFatt">SetInvoiceParameters</a></UL>
+
+
+<P class=Title2><br>
+Obsolete Methods</P>
+
+
+<P class=Title2> <font face="Verdana" size="2">Obsolete System Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+	<a href="epsonfp.html#opClientServerMode">opClientserverMode</a></UL>
+
+
+<P class=Title2><font face="Verdana" size="2">Obsolete Connection</font><font size="2"> Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+<a href="epsonfp.html#CommunicationTest">CommunicationTest</a></UL>
+<P class=Title2><font size="2">Obsolete Italian Fiscal Protocol Methods</font></P>
+<UL class=Normal>
+	
+	<LI>
+<a href="epsonfp.html#opBeginFiscalDocument">BeginFiscalDocument</a><LI>
+    <a href="epsonfp.html#BeginInsertion">BeginInsertion</a><LI><a href="epsonfp.html#BeginRemoval">
+	BeginRemoval</a><LI>
+    <a href="epsonfp.html#CheckAvailabilityReceiptImage">checkAvailabilityReceiptImage</a><LI>
+    <a href="epsonfp.html#CheckAvailabilityReceiptImage">
+	CheckAvailabilityScontrinoSicuro</a><li><a href="epsonfp.html#EditPluPriceExt">EditPluPriceExt</a></li>
+	<li><a href="epsonfp.html#EJFormatSizeSelection">EJFormatSizeSelection</a></li>
+	<LI><a href="epsonfp.html#opEndFiscalDocument">EndFiscalDocument</a><LI>
+    <a href="epsonfp.html#EndInsertion">EndInsertion</a><LI>
+    <a href="epsonfp.html#EndRemoval">EndRemoval</a><li>
+    <a href="epsonfp.html#ErasePluExt">ErasePluExt</a></li>
+	
+	<li><a href="epsonfp.html#GetFiscalDocParameters">GetFiscalDocParameters</a></li>
+<li><a href="epsonfp.html#GetPLUExt">GetPLUExt</a></li>
+<li><a href="epsonfp.html#GetPLUPriceExt">GetPLUPriceExt</a></li>
+	<li>
+    <a href="epsonfp.html#GetPrintResetPluTotalsExt">GetPrintResetPluTotalsExt</a></li>
+	<li>
+    <a href="epsonfp.html#opAttivazioneEuro">opAttivazioneEuro</a></li>
+	<li>
+    <a href="epsonfp.html#opBeginFiscalDocument">opBeginFiscalDocument</a></li>
+	<LI>
+	<a href="epsonfp.html#opEndFiscalDocument">opEndFiscalDocument</a><LI>
+<a href="epsonfp.html#opMemoryDump">opMemoryDump</a><LI>
+	<a href="epsonfp.html#opMissingProductData">opMissingProductData</a><LI>
+	<a href="epsonfp.html#opPrintTotalAmountFiscalDocument">opPrintTotalAmountFiscalDocument</a><LI>
+	<a href="epsonfp.html#opProductData">opProductData</a><LI>
+	<a href="epsonfp.html#opProductDataForDisplay">opProductDataForDisplay</a><LI>
+	<a TARGET="Main" href="epsonfp.html#opProgSalesPromotionTable">opProgSalesPromotionTable</a><LI><a TARGET="Main" href="epsonfp.html#opReadSalesPromotionTable">
+	opReadSalesPromotionTable</a><LI>
+<a TARGET="Main" href="epsonfp.html#opReadSalesPromotionTableAmount">opReadSalesPromotionTableAmount</a><LI>
+<a TARGET="Main" href="epsonfp.html#opReadTotaleFinanziarioDifferenzeTicket">opReadTotaleFinanziarioDifferenzeTicket</a><LI>
+<A HREF="epsonfp.html#opReadTotaleFinanziarioRicevute" TARGET=Main>opReadTotaleFinanziarioRicevute</A><LI>
+<A HREF="epsonfp.html#opReadTotaleFinanziarioScontriniMemoriaFiscale" TARGET=Main>opReadTotaleFinanziarioScontriniMemoriaFiscale</A><LI><a TARGET="Main" href="epsonfp.html#opResetSalesPromotionTableAmount">opResetSalesPromotionTableAmount</a><LI>
+	<A HREF="epsonfp.html#opRiavvioStampaDaFineCarta" TARGET=Main>opRiavvioStampaDaFineCarta</a><LI>
+	<A HREF="epsonfp.html#opRicFiscale" TARGET=Main>opRicFiscale</a><LI>
+	<A HREF="epsonfp.html#opScontrino" TARGET=Main>opScontrino</a><LI>
+    <a href="epsonfp.html#PrinterFiscalization">PrinterFiscalization</a><LI>
+	<font face="Verdana"><a href="epsonfp.html#opRicFiscale">PrintFiscalDocument</a></font><LI>
+	<a TARGET="Main" href="epsonfp.html#opDatiSNoFisc">PrintFiscalDocumentLine</a><LI><font face="Verdana">
+	<a href="epsonfp.html#opPrintTotalAmountFiscalDocument">PrintTotalAmountFiscalDocument</a></font><LI>
+    <a href="epsonfp.html#progReceiptImageConfiguration">progReceiptImageConfiguration</a><LI>
+    <a href="epsonfp.html#progReceiptImageConfiguration">
+	progScontrinoSicuroConfiguration</a><LI>
+    <a href="epsonfp.html#readReceiptImageConfiguration">
+	readReceiptImageConfiguration</a><LI>
+    <a href="epsonfp.html#readReceiptImageConfiguration">
+	readScontrinoSicuroConfiguration</a><LI>
+    <a href="epsonfp.html#sendReceiptImage">sendReceiptImage</a><LI>
+    <a href="epsonfp.html#sendReceiptImage">SendScontrinoSicuro</a><LI>
+	<a href="epsonfp.html#SetFiscalDocParameters">SetFiscalDocParameters</a><LI>
+    <a href="epsonfp.html#SetPluExt">SetPluExt</a></UL>
+<P class=Title2><font size="2">Obsolete International Fiscal Protocol Methods</font></P>
+<UL class=Normal>
+	
+	<LI><a href="epsonfp.html#FiscalDocumentRecord">FiscalDocumentRecord</a><LI>
+    <a href="epsonfp.html#Get_PrintFMReport">Get_PrintFMReport</a><LI>
+    <a href="epsonfp.html#Get_PrintEJReport">Get_PrintEJReport</a><LI>
+    <a href="epsonfp.html#Get_PrintReport">Get_PrintReport</a><li><a href="epsonfp.html#GetFiscalSerialNumber">GetFiscalSerialNumber</a></li>
+	<li><a href="epsonfp.html#GetForeignCurrency">
+	GetForeignCurrency</a></li>
+<li><a href="epsonfp.html#GetGrandTotal">GetGrandTotal</a></li>
+	<li>
+    <a href="epsonfp.html#GetPrinterConfigAndStatus">GetPrinterConfigAndStatus</a></li>
+<li><a href="epsonfp.html#GetPrinterInformation">GetPrinterInformation</a></li><LI>
+    <a href="epsonfp.html#PrintRecAdjustmentVoid">PrintRecAdjustmentVoid</a><LI>
+	<a href="epsonfp.html#PrintRecPlu">PrintRecPlu</a><LI><a href="epsonfp.html#PrintRecRefundVoid">PrintRecRefundVoid</a><LI><a href="epsonfp.html#PrintRecTotalVoid">PrintRecTotalVoid</a><LI>
+	<a href="epsonfp.html#SetFiscalManufacturingSerialNumber">
+	SetFiscalManufacturingSerialNumber</a><LI>
+	<a href="epsonfp.html#SetFiscalSerialNumber">SetFiscalSerialNumber</a><LI>
+    <a href="epsonfp.html#SetForeignCurrency">SetForeignCurrency</a><LI>
+    <a href="epsonfp.html#SetInvoiceManagement">SetInvoiceManagement</a><LI>
+    <a href="epsonfp.html#SetSerialNumber_Greece">SetSerialNumber_Greece</a><LI>
+    <a href="epsonfp.html#UpdateTaxTotals">UpdateTaxTotals</a></UL>
+
+
+<P class=Title2>&nbsp;</P>
+<P class=Title2>Method Return Values</P>
+<p><font face="Verdana" size="2">Positive Return Value</font></p>
+<UL class=Normal>			 
+<LI>
+<A HREF="epsonfp.html#OP_OK" TARGET=Main>OP_OK</a></UL>
+
+
+<p><font size="2" face="Verdana">Erroneous Return Values</font></p>
+<P>
+<UL class=Normal>			 
+<LI><A HREF="epsonfp.html#EERR" TARGET=Main>EERR</a> (see
+<a TARGET="Main" href="epsonfp.html#Printer Errors Table">Printer Errors Table</a>)<LI><A HREF="epsonfp.html#OP_ERR_ACKTIMEOUT" TARGET=Main>OP_ERR_ACKTIMEOUT</a><LI><A HREF="epsonfp.html#OP_ERR_CHKS" TARGET=Main>OP_ERR_CHKS</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_CREATESOCKETFAILED">OP_ERR_CREATESOCKETFAILED</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_DEPRECATED_METHOD">
+OP_ERR_DEPRECATED_METHOD</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_EJ_QUERY">OP_ERR_EJ_QUERY</a><LI>
+<a TARGET="Main" href="#OP_ERR_EXTENDEDFWREGLICENSENOTFOUND">
+OP_ERR_EXTENDEDFWREGLICENSENOTFOUND</a><LI><A HREF="epsonfp.html#OP_ERR_EXTENDEDGRAPHICLICENSENOTFOUND" TARGET=Main>
+OP_ERR_EXTENDEDGRAPHICLICENSENOTFOUND</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_EXTENDEDRTLICENSENOTFOUND">OP_ERR_EXTENDEDRTLICENSENOTFOUND</a><LI><A HREF="epsonfp.html#OP_ERR_EXTENDEDTICKETINGLICENSENOTFOUND" TARGET=Main>
+OP_ERR_EXTENDEDTICKETINGLICENSENOTFOUND</a><LI><A HREF="epsonfp.html#OP_ERR_FILENOTFOUND" TARGET=Main>OP_ERR_FILENOTFOUND</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_INVALID_ARGUMENT_VALUE">OP_ERR_INVALID_ARGUMENT_VALUE</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_MULTI_COMMAND_SEQUENCE_FAILURE">OP_ERR_MULTI_COMMAND_SEQUENCE_FAILURE</a><LI><A HREF="epsonfp.html#OP_ERR_NOCOLL" TARGET=Main>OP_ERR_NOCOLL</a><LI><A HREF="epsonfp.html#OP_ERR_OCXBUSY" TARGET=Main>
+OP_ERR_OCXBUSY</a><LI><A HREF="epsonfp.html#OP_ERR_PORTCLOSE" TARGET=Main>OP_ERR_PORTCLOSE</a><LI><A HREF="epsonfp.html#OP_ERR_STXTIMEOUT" TARGET=Main>OP_ERR_STXTIMEOUT</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_TCPCONNFAILED">OP_ERR_TCPCONNFAILED</a><LI><A HREF="epsonfp.html#OP_ERR_TIMEOUT" TARGET=Main>OP_ERR_TIMEOUT</a><LI>
+<a TARGET="Main" href="epsonfp.html#OP_ERR_USBCONNFAILED">OP_ERR_USBCONNFAILED</a></UL>
+
+
+<p><font size="2" face="Verdana">Reserved Erroneous Return Values</font></p>
+<ul>
+	<li><font face="Verdana" size="2">
+	<a TARGET="Main" href="epsonfp.html#OP_ERR_EXTENDEDPROGRAMMINGLICENSENOTFOUND">
+	OP_ERR_EXTENDEDPROGRAMMINGLICENSENOTFOUND</a></font></li>
+</ul>
+<p><font size="2" face="Verdana">Obsolete Erroneous Return Values</font></p>
+<ul>
+	<li><font face="Verdana" size="2">
+	<A HREF="epsonfp.html#OP_ERR_EUROLOCK" TARGET=Main>OP_ERR_EUROLOCK</a></font></li>
+	<li><font face="Verdana" size="2">
+	<a TARGET="Main" href="epsonfp.html#OP_ERR_RECEIVE_NODATA">OP_ERR_RECEIVE_NODATA</a></font></li>
+	<li><font face="Verdana" size="2">
+	<a TARGET="Main" href="epsonfp.html#OP_ERR_RECEIVE_TIMEOUT">
+OP_ERR_RECEIVE_TIMEOUT</a></font></li>
+</ul>
+
+
+<P class=Title2>&nbsp;</P>
+<P class=Title2>Properties</P>
+<P class=Title2><font size="2">System Properties</font></P>
+<UL class=Normal>
+<LI><a TARGET="Main" href="epsonfp.html#callingProcessName">callingProcessName</a><LI>
+<a TARGET="Main" href="epsonfp.html#contentReadingMultiMode">
+contentReadingMultiMode</a><LI>
+<A HREF="epsonfp.html#Major" TARGET=Main >Major</A><LI><A HREF="epsonfp.html#Minor"TARGET=Main >Minor</A><LI>
+<A HREF="epsonfp.html#OCXBusy" TARGET=Main>OCXBusy</a><LI><A HREF="epsonfp.html#Revision" TARGET=Main>Revision</A></UL>
+
+<P class=Title2><font size="2">Connection Properties</font></P>
+<UL class=Normal>
+<LI><a TARGET="Main" href="epsonfp.html#COMM_Modality">COMM_Modality</a><LI><A HREF="epsonfp.html#COMPort" TARGET=Main>COMPORT</a><LI>
+<a TARGET="Main" href="epsonfp.html#FramePrefix">FramePrefix</a><LI>
+<a TARGET="Main" href="epsonfp.html#INVALID_SOCKET">INVALID_SOCKET</a><LI>
+<A HREF="epsonfp.html#LastTimeoutACK" TARGET=Main>LastTimeoutACK</a><LI>
+<A HREF="epsonfp.html#LastTimeoutOP" TARGET=Main>LastTimeoutOP</a><LI><a TARGET="Main" href="epsonfp.html#RemotePrinterIPAddress">
+RemotePrinterIPAddress</a><LI><a TARGET="Main" href="epsonfp.html#RemotePrinterIPPortNumber">
+RemotePrinterIPPortNumber</a><LI><A HREF="epsonfp.html#Settings" TARGET=Main>Settings</a><LI>
+<a href="epsonfp.html#TCPConnTimeOut">TCPConnTimeOut</a><LI>
+<A HREF="epsonfp.html#TimeoutACK" TARGET=Main>TimeoutACK</a><LI>
+<A HREF="epsonfp.html#TimeoutOP" TARGET=Main>TimeoutOP</a><LI>
+<a TARGET="Main" href="epsonfp.html#UsbAddress">UsbAddress</a></UL>
+<p><font face="Verdana" size="2">Fiscal Protocol Properties</font></p>
+<UL class=Normal>
+<LI><A HREF="epsonfp.html#LastAA" TARGET=Main>LastAA</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastAccessControlIndex">
+LastAccessControlIndex</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastAccessControlParameterValue">
+LastAccessControlParameterValue</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastActivationDeactivationMode">
+LastActivationDeactivationMode</a><LI>
+<A HREF="epsonfp.html#LastAliquota" TARGET=Main>LastAliquota</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastAliquotaX">LastAliquota1 to LastAliquota9</a><LI>
+<a href="epsonfp.html#LastAmountFromScale">LastAmountFromScale</a><LI>
+<a href="epsonfp.html#LastATECOCode">LastATECOCode</a><LI>
+<a href="epsonfp.html#LastATECOIndex">LastATECOIndex</a><LI>
+<a href="epsonfp.html#LastAutoZReportMode">LastAutoZReportMode</a><LI>
+<a href="epsonfp.html#LastBackgroundProgramEnabled">LastBackgroundProgramEnabled</a><LI>
+<a href="epsonfp.html#LastBackgroundProgramScriptName">
+LastBackgroundProgramScriptName</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastBarcodePLU">LastBarcodePLU</a><LI>
+<A HREF="epsonfp.html#LastCodOprSegr" TARGET=Main>LastCodOprSegr</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCodPLU">LastCodPLU</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCommunicationInterface">
+LastCommunicationInterface</a><LI>
+<A HREF="epsonfp.html#LastConf" TARGET=Main>LastConf</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCORSOrigin">LastCORSOrigin</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCORSOriginSupported">
+LastCORSOriginSupported</a><LI>
+<A HREF="epsonfp.html#LastCPUsw" TARGET=Main>LastCPUsw</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCustomerID">LastCustomerID</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCustomerIDType">LastCustomerIDType</a><LI>
+<A HREF="epsonfp.html#LastDate" TARGET=Main>LastDate</a><LI>
+<a href="epsonfp.html#LastDatePeriodicalCheck">LastDatePeriodicalCheck</a><LI>
+<A HREF="epsonfp.html#LastDatoLetto" TARGET=Main>LastDatoLetto</A><LI>
+<a TARGET="Main" href="epsonfp.html#LastDDNOptions">LastDDNOptions</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDDNPrefix">LastDDNPrefix</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDDNProgramName">LastDDNProgramName</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDDNSuffix">LastDDNSuffix</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDepartmentMode">LastDepartmentMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDepartmentOffsetMode">
+LastDepartmentOffsetMode</a><LI>
+<A HREF="epsonfp.html#LastDescCartaCC" TARGET=Main>LastDescCartaCC</a><LI>
+<a href="epsonfp.html#LastDescCategory">LastDescCategory</a><LI>
+<A HREF="epsonfp.html#LastDescContante" TARGET=Main>LastDescContante</a><LI>
+<A HREF="epsonfp.html#LastDescEsenzione" TARGET=Main>LastDescEsenzione</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDescLotteryMessageLine">
+LastDescLotteryMessageLine</a><LI>
+<A HREF="epsonfp.html#LastDescOpr" TARGET=Main>LastDescOpr</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDescPLU">LastDescPLU</a><LI>
+<A HREF="epsonfp.html#LastDescReparto" TARGET=Main>LastDescReparto</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDescrMessage">LastDescrMessage</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDescrSuffPrefNumFatture">
+LastDescrSuffPrefNumFatture</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDescrSuffPrefNumFatturePos">
+LastDescrSuffPrefNumFatturePos</a><LI>
+<A HREF="epsonfp.html#LastDescrRigaIntestazione" TARGET=Main>LastDescrRigaIntestazione</a><LI>
+<A HREF="epsonfp.html#LastDescTicket" TARGET=Main>LastDescTicket</a><LI>
+<A HREF="epsonfp.html#LastDescValuta" TARGET=Main>LastDescValuta</a><LI>
+<A HREF="epsonfp.html#LastDGFE" TARGET=Main>LastDGFE</a><LI>
+<A HREF="epsonfp.html#LastDGFENum" TARGET=Main>LastDGFENum</a><LI>
+<a href="epsonfp.html#LastDGFESize">LastDGFESize</a><LI>
+<A HREF="epsonfp.html#LastDGFEState" TARGET=Main>LastDGFEState</a><LI>
+<A HREF="epsonfp.html#LastDGFEUtil" TARGET=Main>LastDGFEUtil</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionBytesFree">
+LastDiskPartitionBytesFree</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionBytesFree2">
+LastDiskPartitionBytesFree2</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionBytesUsed">
+LastDiskPartitionBytesUsed</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionBytesUsed2">
+LastDiskPartitionBytesUsed2</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionINodesFree">
+LastDiskPartitionINodesFree</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionINodesFree2">
+LastDiskPartitionINodesFree2</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionINodesUsed">
+LastDiskPartitionINodesUsed</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDiskPartitionINodesUsed2">
+LastDiskPartitionINodesUsed2</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDocumentEmissionTypes">
+LastDocumentEmissionTypes</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDocumentEmissionValidity">
+LastDocumentEmissionValidity</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDocumentRefundVoidStatus">
+LastDocumentRefundVoidStatus</a><LI>
+<A HREF="epsonfp.html#LastEERR" TARGET=Main>LastEERR</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastEFTPOSOutcome">LastEFTPOSOutcome</a><LI>
+<a href="epsonfp.html#LastEmailParameter">LastEmailParameter</a><LI>
+<a href="epsonfp.html#LastEmailParameterValue">LastEmailParameterValue</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFiscalDocumentNumber">
+LastFiscalDocumentNumber</a><LI>
+<A HREF="epsonfp.html#LastFlag" TARGET=Main>LastFlag</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFPMateUpdateEnabled">
+LastFPMateUpdateEnabled</a><LI>
+<A HREF="epsonfp.html#LastGG" TARGET=Main>LastGG</a><LI>
+<A HREF="epsonfp.html#LastGranTotale" TARGET=Main>LastGranTotale</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastGranTotaleDocDiAnnullo">
+LastGranTotaleDocDiAnnullo</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastGranTotaleDocDiReso">
+LastGranTotaleDocDiReso</a><LI>
+<a href="epsonfp.html#LastGranTotaleNoteDiCredito">LastGranTotaleNoteDiCredito</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastGraphicFileMode">LastGraphicFileMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastGraphicParametersAll">
+LastGraphicParametersAll</a><LI>
+<A HREF="epsonfp.html#LastGruppoStampa" TARGET=Main>LastGruppoStampa</a><LI>
+<A HREF="epsonfp.html#LastHH" TARGET=Main>LastHH</a><LI>
+<A HREF="epsonfp.html#LastImp" TARGET=Main>LastImp</a><LI>
+<A HREF="epsonfp.html#LastImponibileLetto" TARGET=Main>LastImponibileLetto</a><LI>
+<a href="epsonfp.html#LastImportoContanteDesc">LastImportoContanteDesc</a><LI>
+<A HREF="epsonfp.html#LastImportoValuta" TARGET=Main>LastImportoValuta</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastIndex">LastIndex</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastInstantLotteryVersion">
+LastInstantLotteryVersion</a><LI>
+<a href="epsonfp.html#LastIntelligentCategory">LastIntelligentCategory</a><LI>
+<a href="epsonfp.html#LastIntelligentIndex">LastIntelligentIndex</a><LI>
+<a href="epsonfp.html#LastIntelligentParameterValue">
+LastIntelligentParameterValue</a><LI>
+<a href="epsonfp.html#LastInvoiceEndNumber">LastInvoiceEndNumber</a><LI>
+<a href="epsonfp.html#LastInvoiceStartNumber">LastInvoiceStartNumber</a><LI>
+<a href="epsonfp.html#LastIpVersion">LastIpVersion</a><LI>
+<A HREF="epsonfp.html#LastIsPaymentLightGlobal" TARGET=Main>LastIsPaymentLightGlobal</a><LI>
+<A HREF="epsonfp.html#LastItem" TARGET=Main>LastItem</a><LI>
+<a href="epsonfp.html#LastLanParameter">LastLanParameter</a><LI>
+<a href="epsonfp.html#LastLanParameterValue">LastLanParameterValue</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLastCodesRequestResult">
+LastLastCodesRequestResult</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLastCodesRequestSubError">
+LastLastCodesRequestSubError</a><LI>
+<a href="epsonfp.html#LastLatestZReportDate">LastLatestZReportDate</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportDay">LastLatestZReportDay</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportHour">LastLatestZReportHour</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportMin">LastLatestZReportMin</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportMonth">
+LastLatestZReportMonth</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportNumber">
+LastLatestZReportNumber</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLatestZReportYear">LastLatestZReportYear</a><LI>
+<A HREF="epsonfp.html#LastLimite" TARGET=Main>LastLimite</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLogoIndex">LastLogoIndex</a><LI>
+<a href="epsonfp.html#LastMaintenanceCounterReset">LastMaintenanceCounterReset</a><LI>
+<a href="epsonfp.html#LastMaintenanceCounterType">LastMaintenanceCounterType</a><LI>
+<a href="epsonfp.html#LastMaintenanceCounterValue">LastMaintenanceCounterValue</a><LI>
+<A HREF="epsonfp.html#LastMatrFisc" TARGET=Main>LastMatrFisc</a><LI>
+<A HREF="epsonfp.html#LastMatrFiscExtended" TARGET=Main>LastMatrFiscExtended</a><LI>
+<A HREF="epsonfp.html#LastMFsw" TARGET=Main>LastMFsw</a><LI>
+<A HREF="epsonfp.html#LastMin" TARGET=Main>LastMin</a><LI>
+<A HREF="epsonfp.html#LastMM" TARGET=Main>LastMM</a><LI>
+<A HREF="epsonfp.html#LastModel" TARGET=Main>LastModel</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNaturaDesc">LastNaturaDesc</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNaturaPrintSymbol">LastNaturaPrintSymbol</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNaturaTXSymbol">LastNaturaTXSymbol</a><LI>
+<A HREF="epsonfp.html#LastNCartaCC" TARGET=Main>LastNCartaCC</a><LI>
+<a href="epsonfp.html#LastNCategory">LastNCategory</a><LI>
+<A HREF="epsonfp.html#LastNContanteDesc" TARGET=Main>LastNContanteDesc</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNKey">LastNKey</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNotUsed">LastNotUsed</a><LI>
+<A HREF="epsonfp.html#LastNR" TARGET=Main>LastNR</a><LI>
+<A HREF="epsonfp.html#LastNReparto" TARGET=Main>LastNReparto</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNRepPLU">LastNRepPLU</a><LI>
+<A HREF="epsonfp.html#LastNRigheBiancheFatt" TARGET=Main>LastNRigheBiancheFatt</a><LI>
+<A HREF="epsonfp.html#LastNRigheFatt" TARGET=Main>LastNRigheFatt</a><LI>
+<A HREF="epsonfp.html#LastNS" TARGET=Main>LastNS</a><LI>
+<A HREF="epsonfp.html#LastNTassa" TARGET=Main>LastNTassa</a><LI>
+<A HREF="epsonfp.html#LastNTassaRep" TARGET=Main>LastNTassaRep</a><LI>
+<A HREF="epsonfp.html#LastNTipoTicket" TARGET=Main>LastNTipoTicket</a><LI>
+<A HREF="epsonfp.html#LastNum" TARGET=Main>LastNum</a><LI>
+<A HREF="epsonfp.html#LastNumAzzeramenti" TARGET=Main>LastNumAzzeramenti</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfAcceptedLotteryDocuments">
+LastNumberOfAcceptedLotteryDocuments</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfCopies">LastNumberOfCopies</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfCurrentEReceiptFiles">
+LastNumberOfCurrentEReceiptFiles</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfCurrentLotteryDocuments">
+LastNumberOfCurrentLotteryDocuments</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfCurrentLotteryFiles">
+LastNumberOfCurrentLotteryFiles</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfOldEReceiptFiles">
+LastNumberOfOldEReceiptFiles</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfOldLotteryFiles">
+LastNumberOfOldLotteryFiles</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfQueuedLotteryDocuments">
+LastNumberOfQueuedLotteryDocuments</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfRejectedEReceiptFiles">
+LastNumberOfRejectedEReceiptFiles</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfRejectedLotteryDocuments">
+LastNumberOfRejectedLotteryDocuments</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumberOfRejectedLotteryFiles">
+LastNumberOfRejectedLotteryFiles</a><LI>
+<A HREF="epsonfp.html#LastNumConf" TARGET=Main>LastNumConf</a><LI>
+<A HREF="epsonfp.html#LastNumeroOperatore" TARGET=Main>LastNumeroOperatore</a><LI>
+<A HREF="epsonfp.html#LastNumFatt" TARGET=Main>LastNumFatt</a><LI>
+<A HREF="epsonfp.html#LastNumFlag" TARGET=Main>LastNumFlag</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumNatura">LastNumNatura</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumRemainingCodes">LastNumRemainingCodes</a><LI>
+<A HREF="epsonfp.html#LastNumRiga" TARGET=Main>LastNumRiga</a><LI>
+<A HREF="epsonfp.html#LastNumSF" TARGET=Main>LastNumSF</a><LI>
+<A HREF="epsonfp.html#LastNumSNF" TARGET=Main>LastNumSNF</a><LI>
+<A HREF="epsonfp.html#LastNValuta" TARGET=Main>LastNValuta</a><LI>
+<A HREF="epsonfp.html#LastOEM" TARGET=Main>LastOEM</a><LI>
+<A HREF="epsonfp.html#LastOP" TARGET=Main>LastOP</a><LI>
+<A HREF="epsonfp.html#LastOPCode" TARGET=Main>LastOPCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastOPCodeData">LastOPCodeData</a><LI>
+<A HREF="epsonfp.html#LastParametroDaLeggere" TARGET=Main>LastParametroDaLeggere</A><LI>
+<A HREF="epsonfp.html#LastPerOpr" TARGET=Main>LastPerOpr</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPersonalisedOffsetMultiple">
+LastPersonalisedOffsetMultiple</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPHPEnabled">LastPHPEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPHPScriptName">LastPHPScriptName</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPHPScriptType">LastPHPScriptType</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_ActionCode">LastPOS_ActionCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_FailureDescription">
+LastPOS_FailureDescription</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_HostDailyTotal">
+LastPOS_HostDailyTotal</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_IPaddress">LastPOS_IPaddress</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_MessageCode">LastPOS_MessageCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_ReplyString">LastPOS_ReplyString</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_TCPPortNumber">LastPOS_TCPPortNumber</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_TerminalDailyTotal">
+LastPOS_TerminalDailyTotal</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_TerminalID">LastPOS_TerminalID</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPOS_TransactionResult">
+LastPOS_TransactionResult</a><LI>
+<A HREF="epsonfp.html#LastPrezzo1" TARGET=Main>LastPrezzo1</a><LI>
+<A HREF="epsonfp.html#LastPrezzo2" TARGET=Main>LastPrezzo2</a><LI>
+<A HREF="epsonfp.html#LastPrezzo3" TARGET=Main>LastPrezzo3</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrice1PLU">LastPrice1PLU</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrice2PLU">LastPrice2PLU</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrice3PLU">LastPrice3PLU</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrintDevice">LastPrintDevice</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrintMode">LastPrintMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPrintX01FinancialReport">
+LastPrintX01FinancialReport</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPS2Fun">LastPS2Fun</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPS2Key">LastPS2Key</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastReceiptJSONEnabled">
+LastReceiptJSONEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastRequestType">LastRequestType</a><LI>
+<A HREF="epsonfp.html#LastRest" TARGET=Main>LastRest</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastResult">LastResult</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastResultCode">LastResultCode</a><LI>
+<A HREF="epsonfp.html#LastRim" TARGET=Main>LastRim</a><LI>
+<a href="epsonfp.html#LastRTDateCAAECertificateExpiration">LastRTDateCAAECertificateExpiration</a><LI>
+			<a href="epsonfp.html#LastRTDateDeviceCertificateExpiration">LastRTDateDeviceCertificateExpiration</a><LI>
+			<a href="epsonfp.html#LastRTDayOpened">LastRTDayOpened</a><LI>
+			<a href="epsonfp.html#LastRTDeviceType">LastRTDeviceType</a><LI>
+			<a href="epsonfp.html#LastRTFirmwareBuildNumber">LastRTFirmwareBuildNumber</a><LI>
+			<a href="epsonfp.html#LastRTFirmwareUpdateResult">LastRTFirmwareUpdateResult</a><LI>
+			<a href="epsonfp.html#LastRTMainState">LastRTMainState</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastRTMatrFisc">LastRTMatrFisc</a><LI>
+			<a href="epsonfp.html#LastRTNonWorkingPeriod">LastRTNonWorkingPeriod</a><LI>
+			<a href="epsonfp.html#LastRTNumberOfArchivedRejectedFiles">LastRTNumberOfArchivedRejectedFiles</a><LI>
+			<a href="epsonfp.html#LastRTNumberOfCurrentFiles">LastRTNumberOfCurrentFiles</a><LI>
+			<a href="epsonfp.html#LastRTNumberOfOldFiles">LastRTNumberOfOldFiles</a><LI>
+			<a href="epsonfp.html#LastRTNumberOfRejectedFiles">LastRTNumberOfRejectedFiles</a><LI>
+			<a href="epsonfp.html#LastRTOutOfServiceCondition">LastRTOutOfServiceCondition</a><LI>
+			<a href="epsonfp.html#LastRTRecoverCertificateCondition">LastRTRecoverCertificateCondition</a><LI>
+			<a href="epsonfp.html#LastRTSDFileSystemVersionNumber">LastRTSDFileSystemVersionNumber</a><LI>
+			<a href="epsonfp.html#LastRTSubState">LastRTSubState</a><LI>
+			<a href="epsonfp.html#LastRTTrainingDemoSimulationMode">LastRTTrainingDemoSimulationMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastSalesType">LastSalesType</a><LI>
+			<a TARGET="Main" href="epsonfp.html#LastSambaEnabled">
+			LastSambaEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastSec">LastSec</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastSpare">LastSpare</a><LI>
+<A HREF="epsonfp.html#LastStampaIntestazione" TARGET=Main>LastStampaIntestazione</a><LI>
+<A HREF="epsonfp.html#LastState" TARGET=Main>LastState</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastSubRim">LastSubRim</a><LI>
+<A HREF="epsonfp.html#LastSuperGruppoMerceologico" TARGET=Main>LastSuperGruppoMerceologico</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTaxAuthorityErrorCode">
+LastTaxAuthorityErrorCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTaxAuthorityReplyID">
+LastTaxAuthorityReplyID</a><LI>
+<a href="epsonfp.html#LastTillId">LastTillId</a><LI>
+<a href="epsonfp.html#LastTimeout">LastTimeout</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTipoRichiestaSubTotal">LastTipoRichiestaSubTotal</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTipoRiga">LastTipoRiga</a><LI>
+<A HREF="epsonfp.html#LastTipoStampa" TARGET=Main>LastTipoStampa</a><LI>
+<A HREF="epsonfp.html#LastTotAC" TARGET=Main>LastTotAC</a><LI>
+<A HREF="epsonfp.html#LastTotaleConteggiLetti" TARGET=Main>LastTotaleConteggiLetti</A><LI>
+<A HREF="epsonfp.html#LastTotaleImportiLetti" TARGET=Main>LastTotaleImportiLetti</A><LI>
+<A HREF="epsonfp.html#LastTotalePezziLetti" TARGET=Main>LastTotalePezziLetti</A><LI>
+<A HREF="epsonfp.html#LastTotalePezziRepartoLetti" TARGET=Main>LastTotalePezziRepartoLetti</A><LI>
+<a TARGET="Main" href="epsonfp.html#LastTotAmountPLU">LastTotAmountPLU</a><LI>
+<A HREF="epsonfp.html#LastTotFisc" TARGET=Main>LastTotFisc</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTotItemPLU">LastTotItemPLU</a><LI>
+<A HREF="epsonfp.html#LastTotNFisc" TARGET=Main>LastTotNFisc</a><LI>
+<a href="epsonfp.html#LastTrailerLineDescription">LastTrailerLineDescription</a><LI>
+<a href="epsonfp.html#LastTrailerLineNumber">LastTrailerLineNumber</a><LI>
+<A HREF="epsonfp.html#LastUMFattura" TARGET=Main>LastUMFattura</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastUUIDOrPassphrase">LastUUIDOrPassphrase</a><LI>
+<A HREF="epsonfp.html#LastValoreTicket" TARGET=Main>LastValoreTicket</a><LI>
+<A HREF="epsonfp.html#LastValoreValuta" TARGET=Main>LastValoreValuta</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastVentilazione">LastVentilazione</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastVentilazioneMode">LastVentilazioneMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastVentVatColumnPrintMode">
+LastVentVatColumnPrintMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebApplicationEnabled">
+LastWebApplicationEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebAppMemType">LastWebAppMemType</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebServerPassword">LastWebServerPassword</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebServerSSLMode">LastWebServerSSLMode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebServerUserID">LastWebServerUserID</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebSocketMode">LastWebSocketMode</a><LI>
+<a href="epsonfp.html#LastWeightFromScale">LastWeightFromScale</a><LI>
+<a href="epsonfp.html#LastZReportNumber">LastZReportNumber</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastZReportPrinterDate">
+LastZReportPrinterDate</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastZReportSearchResultCode">
+LastZReportSearchResultCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastZReportTaxAuthorityOperationID">
+LastZReportTaxAuthorityOperationID</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastZReportTaxAuthorityReplyDate">
+LastZReportTaxAuthorityReplyDate</a><LI>
+<a TARGET="Main" href="epsonfp.html#OEMStringConversion">OEMStringConversion</a></UL>
+
+<p>&nbsp;</p>
+<p><font face="Verdana" style="font-size: 13pt">Special Properties</font></p>
+<p><font face="Verdana" size="2">RT Properties</font></p>
+<UL class=Normal>
+<LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedLicenseRT">ExtendedLicenseRT</a><LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedRTLicense">ExtendedRTLicense</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastAuthorisedTechCF">LastAuthorisedTechCF</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCAAECertificateURL">
+LastCAAECertificateURL</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastDeviceCertificateURL">
+LastDeviceCertificateURL</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFirmwareURL">LastFirmwareURL</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFirmwareURLFileType">
+LastFirmwareURLFileType</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastInterventionDescription">
+LastInterventionDescription</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastInterventionOperationFlag">
+LastInterventionOperationFlag</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLabTaxCode">LastLabTaxCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumIndexInterventionFunction">
+LastNumIndexInterventionFunction</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNumSequenceRecord">LastNumSequenceRecord</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastRetailerTaxCode">LastRetailerTaxCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTaxAuthorityServiceCode">
+LastTaxAuthorityServiceCode</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastURL">LastURL</a><LI>
+<a href="epsonfp.html#LastURLPassword">LastURLPassword</a><LI>
+<a href="epsonfp.html#LastURLUsername">LastURLUsername</a></UL>
+<P class=Title2><font size="2">Box Office Tickets </font><font face="Verdana" size="2">
+Properties</font></P>
+<ul>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<A HREF="epsonfp.html#ExtendedLicenseTicketing" TARGET=Main>
+ExtendedLicenseTicketing</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#ExtendedTicketingLicense">ExtendedTicketingLicense</a></font></li>
+</ul>
+<p><font face="Verdana" size="2">Other Special Properties</font></p>
+<UL class=Normal>
+<LI><a TARGET="Main" href="epsonfp.html#ExtendedFWRegLicense">
+ExtendedFWRegLicense</a><LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedGraphicLicense">
+ExtendedGraphicLicense</a><LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedLicenseFWReg">ExtendedLicenseFWReg</a><LI>
+<A HREF="epsonfp.html#ExtendedLicenseGraphic" TARGET=Main>ExtendedLicenseGraphic</a><LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedLicenseLottery">
+ExtendedLicenseLottery</a><LI>
+<a TARGET="Main" href="epsonfp.html#ExtendedLotteryLicense">
+ExtendedLotteryLicense</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastBusinessTaxCodeLotteryRule">
+LastBusinessTaxCodeLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCashPaymentLotteryRule">
+LastCashPaymentLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastChequePaymentLotteryRule">
+LastChequePaymentLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCurrentFirmwareBuildNumber">
+LastCurrentFirmwareBuildNumber</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastCurrentFirmwareVersion">
+LastCurrentFirmwareVersion</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastElectronicPaymentLotteryRule">
+LastElectronicPaymentLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFirmwareRegistrationKey">
+LastFirmwareRegistrationKey</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastFirmwareRegistrationStatus">
+LastFirmwareRegistrationStatus</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastLotteryThresholdAmount">
+LastLotteryThresholdAmount</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastNotPaidPaymentLotteryRule">
+LastNotPaidPaymentLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPayDiscountLotteryRule">
+LastPayDiscountLotteryRule</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastPersonalTaxCodeLotteryRule">
+LastPersonalTaxCodeLotteryRule</a><LI>
+<a href="epsonfp.html#LastRxCommandInDirectIoMode">LastRxCommandInDirectIoMode</a><LI>
+<a href="epsonfp.html#LastRxDataInDirectIoMode">LastRxDataInDirectIoMode</a><LI>
+<a href="epsonfp.html#LastRxStringInDirectIoMode">LastRxFrameInDirectIoMode</a><LI>
+			<a href="epsonfp.html#LastSDFirmwareFilename">LastSDFirmwareFilename</a><LI>
+			<a href="epsonfp.html#LastSDFirmwareSize">LastSDFirmwareSize</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastSubIndex">LastSubIndex</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastTicketPaymentLotteryRule">
+LastTicketPaymentLotteryRule</a></UL>
+<p><font face="Verdana" size="2">Epson Reserved Properties</font></p>
+<ul>
+	<LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#ExtendedLicenseProgramming">ExtendedLicenseProgramming</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#ExtendedProgrammingLicense">ExtendedProgrammingLicense</a></font><li>
+	<font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastForcedPaperWidth58">LastForcedPaperWidth58</a></font></li>
+</ul>
+<p>&nbsp;</p>
+<p><font face="Verdana"><span style="font-size: 13pt">Displaced Fiscal Protocol Properties</span></font><span style="font-size: 13pt"><!-------------------------------- ELENCO COSTANTI -----------------------------></span></p>
+<UL class=Normal>
+<LI>
+<a TARGET="Main" href="epsonfp.html#LastAutoZReportEnabled">
+LastAutoZReportEnabled</a><LI>
+<A HREF="epsonfp.html#LastCC" TARGET=Main>LastCC</a><LI>
+<A HREF="epsonfp.html#LastCodProd" TARGET=Main>LastCodProd</a><LI>
+<A HREF="epsonfp.html#LastNettoPrecedente" TARGET=Main>LastNettoPrecedente</a><LI>
+<A HREF="epsonfp.html#LastNumTick" TARGET=Main>LastNumTick</a><LI>
+<A HREF="epsonfp.html#LastPerc" TARGET=Main>LastPerc</a><LI>
+<A HREF="epsonfp.html#LastPercReparto" TARGET=Main>LastPercReparto</a><LI>
+<A HREF="epsonfp.html#LastPre" TARGET=Main>LastPre</a><LI>
+<A HREF="epsonfp.html#LastQta" TARGET=Main>LastQta</a><LI>
+<A HREF="epsonfp.html#LastRep" TARGET=Main>LastRep</a><LI>
+<A HREF="epsonfp.html#LastSubT" TARGET=Main>LastSubT</a><LI>
+<A HREF="epsonfp.html#LastSubTotFisc" TARGET=Main>LastSubTotFisc</a><LI>
+<A HREF="epsonfp.html#LastSubTotNFisc" TARGET=Main>LastSubTotNFisc</a><LI>
+<A HREF="epsonfp.html#LastTipoPre" TARGET=Main>LastTipoPre</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastUSBPenDriveEnabled">
+LastUSBPenDriveEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebServerSSLEnabled">
+LastWebServerSSLEnabled</a><LI>
+<a TARGET="Main" href="epsonfp.html#LastWebSocketEnabled">LastWebSocketEnabled</a></UL>
+
+<p>&nbsp;</p>
+<p><font face="Verdana" style="font-size: 13pt">Obsolete Properties</font></p>
+<p><font face="Verdana" size="2">Obsolete System Properties</font></p>
+
+<UL class=Normal>
+<LI><A HREF="epsonfp.html#EuroSettings" TARGET=Main>EuroSettings</a><LI>
+<a href="epsonfp.html#LastRxDataInClientServerMode">LastRxDataInClientServerMode</a><LI>
+<a href="epsonfp.html#OPERATING_Mode">OPERATING_Mode</a></UL>
+<p><font size="2" face="Verdana">Obsolete Connection Properties</font></p>
+
+<!-------------------------------- ELENCO ERRORI ----------------------------->
+
+<UL class=Normal>
+<LI>
+<a TARGET="Main" href="epsonfp.html#PortNumber">PortNumber</a><LI>
+<A HREF="epsonfp.html#Retry" TARGET=Main>Retry</a><LI>
+<a TARGET="Main" href="epsonfp.html#UsbPrinterId">UsbPrinterId</a></UL>
+
+
+<p><font size="2" face="Verdana">Obsolete Fiscal Protocol Properties</font><!-------------------------------- ELENCO COSTANTI -----------------------------></p>
+<ul>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastAPPROVAL">LastAPPROVAL</a></font></li><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastAREAID">LastAREAID</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastBarcodePromo">LastBarcodePromo</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastCodKeyPromo">LastCodKeyPromo</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastCodPLUPromo">LastCodPLUPromo</a></font><li>
+	<font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastConfigAndStatus">LastConfigAndStatus</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastConfigurationCode">LastConfigurationCode</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastCountryDependentField">LastCountryDependentField</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastCustomizationCode">LastCustomizationCode</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastDescPromo">LastDescPromo</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastDocType">LastDocType</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastEjFontCodePage">LastEjFontCodePage</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastEJRowNumber">LastEJRowNumber</a></font></li><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFiscalDocDefaultPrintFiscalDoc">LastFiscalDocDefaultPrintFiscalDoc</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFiscalDocNumber">LastFiscalDocNumber</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFiscalDocNumberOfHeaderLines">LastFiscalDocNumberOfHeaderLines</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFiscalDocNumberOfLines">LastFiscalDocNumberOfLines</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFiscalDocPrintHeader">LastFiscalDocPrintHeader</a></font><li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastFiscalEngineVersion">LastFiscalEngineVersion</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFMData">LastFMData</a></font></li><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastForeignCurrencyChangeRate">LastForeignCurrencyChangeRate</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastForeignCurrencyCode">LastForeignCurrencyCode</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastForeignCurrencyDescription">LastForeignCurrencyDescription</a></font><li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastFSN">LastFSN</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastGrandTotalCode">LastGrandTotalCode</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastKernelVersion">LastKernelVersion</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastMemoryDump">LastMemoryDump</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastMemoryDumpBytesToRead">LastMemoryDumpBytesToRead</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastMemoryDumpHexInitAddressToRead">
+	LastMemoryDumpHexInitAddressToRead</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastMemoryDumpType">LastMemoryDumpType</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastNCategoryPLU">LastNCategoryPLU</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastNRepPromo">LastNRepPromo</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastNumPromo">LastNumPromo</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastOperationType">LastOperationType</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastParameter">LastParameter</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt"><a href="epsonfp.html#LastPrFontCodePage">LastPrFontCodePage</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastPricePromo">LastPricePromo</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastPrinterCountry">LastPrinterCountry</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastPrinterModel">LastPrinterModel</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastPrinterVersion">LastPrinterVersion</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastReceiptImageParameter">LastReceiptImageParameter</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+	<a href="epsonfp.html#LastReceiptImageParameterValue">
+	LastReceiptImageParameterValue</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastReportData">LastReportData</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastRowFont">LastRowFont</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastScoSicuroParameter">LastScoSicuroParameter</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastScoSicuroParameterValue">LastScoSicuroParameterValue</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTicketNumber">LastTicketNumber</a></font></li>
+	<li>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTimeStamp">LastTimeStamp</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalAmountRead">LastTotalAmountRead</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalDiscountDep">LastTotalDiscountDep</a></font></li>
+	<li><font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalDiscountSubtotal">LastTotalDiscountSubtotal</a></font></li><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalDocumentClassI">LastTotalDocumentClassI</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalDocumentClassIII">LastTotalDocumentClassIII</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalGrossAmount">LastTotalGrossAmount</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalItemRead">LastTotalItemRead</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#LastTotalVatAmount">LastTotalVatAmount</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastTotImp1">LastTotImp1</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastTotImp2">LastTotImp2</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastTotOp1">LastTotOp1</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastTotOp2">LastTotOp2</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a TARGET="Main" href="epsonfp.html#LastTypePromo">LastTypePromo</a></font></ul>
+
+
+<P class=Title2> &nbsp;</P>
+<P class=Title2> Enumerators</P>
+<P>
+<UL class=Normal>
+<LI><a TARGET="Main" href="epsonfp.html#enum_EPS_ARCHIVE_FOLDER">
+enum_EPS_ARCHIVE_FOLDER</a><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_CONNECTIVITY_TEST_REQUESTED">
+enum_EPS_CONNECTIVITY_TEST_REQUESTED</a><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_DEPT_MODE">enum_EPS_DEPT_MODE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_DOC_EMISSION_TYPES">enum_EPS_DOC_EMISSION_TYPES</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_DOC_EMISSION_VALIDITY">
+enum_EPS_DOC_EMISSION_VALIDITY</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_EFTPOS_ACT_DEACT_MODE">
+enum_EPS_EFTPOS_ACT_DEACT_MODE</a></font><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_EREC_CUSTOMER_ID_TYPE">
+enum_EPS_EREC_CUSTOMER_ID_TYPE</a><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_EXPORT_DESTINATION">enum_EPS_EXPORT_DESTINATION</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_EXPORT_MODE">enum_EPS_EXPORT_MODE</a></font><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_FIRMWARE_REPOSITORY_LOCATION">
+enum_EPS_FIRMWARE_REPOSITORY_LOCATION</a><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_FIRMWARE_UP_REGISTRATION_FUNCTION">
+enum_EPS_FIRMWARE_UP_REGISTRATION_FUNCTION</a><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_FREE_OF_CHARGE_COUNTER_DOC_TYPE">
+enum_EPS_FREE_OF_CHARGE_COUNTER_DOC_TYPE</a><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_GRAPHIC_FILE_MODE">enum_EPS_GRAPHIC_FILE_MODE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_LOTTERY_MESSAGE_PRINTING">
+enum_EPS_LOTTERY_MESSAGE_PRINTING</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_LOTTERY_SEARCH_READ_DOCUMENT_TYPE">
+enum_EPS_LOTTERY_SEARCH_READ_DOCUMENT_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_MAINTENANCE_COUNTER">enum_EPS_MAINTENANCE_COUNTER</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_MODIFIER_TYPE">enum_EPS_MODIFIER_TYPE</a></font><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_MOVE_FILE_DIRECTION">
+enum_EPS_MOVE_FILE_DIRECTION</a><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_NOT_PAID_COUNTER_TYPE">
+enum_EPS_NOT_PAID_COUNTER_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_PHP_SCRIPT_TYPE">enum_EPS_PHP_SCRIPT_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_READ_ACCESS_CONTROL_FUNCTION">
+enum_EPS_READ_ACCESS_CONTROL_FUNCTION</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_SALES_TYPE">enum_EPS_SALES_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_SET_MANAGE_ACCESS_CONTROL_FUNCTION">
+enum_EPS_SET_MANAGE_ACCESS_CONTROL_FUNCTION</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_TAX_COUNTER_TYPE">enum_EPS_TAX_COUNTER_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_TRANS_CODE_TYPE">enum_EPS_TRANS_CODE_TYPE</a></font><LI>
+<a TARGET="Main" href="epsonfp.html#enum_EPS_URL_AUTH_TYPE">
+enum_EPS_URL_AUTH_TYPE</a><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_URL_TYPE">enum_EPS_URL_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_VENT_VAT_COLUMN_PRINT_MODE">
+enum_EPS_VENT_VAT_COLUMN_PRINT_MODE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_WEB_APP_MEM_TYPE">enum_EPS_WEB_APP_MEM_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_ADDITIONAL_FISCAL_DOCUMENT_HEADER_LOCATION">
+enumEPS_ADDITIONAL_FISCAL_DOCUMENT_HEADER_LOCATION</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_ALIGNLIGHT">enumEPS_ALIGNLIGHT</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_COMM_MODALITY">enumEPS_COMM_MODALITY</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_INT_ERR">enumEPS_INT_ERR</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_OP_RETVALUE">enumEPS_OP_RETVALUE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_OPCODE">enumEPS_OPCODE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_PAPER">enumEPS_PAPER</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_PERIODO">enumEPS_PERIODO</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumPAYMENT_TYPE">enumPAYMENT_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumSubRim">enumSubRim</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumTipologiaRichiestaDGFE">enumTipologiaRichiestaDGFE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumTipologiaScontrinoDGFE">enumTipologiaScontrinoDGFE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumTipoStampaVisSubtotale">enumTipoStampaVisSubtotale</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumTypeTicket">enumTypeTicket</a></font></UL>
+
+
+<P class=Title2> Obsolete Enumerators</P>
+<P>
+<UL class=Normal>
+<LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_ADJIUSTMENT_VOID_TYPE">
+enum_EPS_ADJIUSTMENT_VOID_TYPE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_DGFE_REPORT">enum_EPS_DGFE_REPORT</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_DISPLAY_ALIGNMENT">enum_EPS_DISPLAY_ALIGNMENT</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_FM_REPORT">enum_EPS_FM_REPORT</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_MEMORY_DUMP">enum_EPS_MEMORY_DUMP</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enum_EPS_REPORT">enum_EPS_REPORT</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_EUROSETTINGS">enumEPS_EUROSETTINGS</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_OPERATING_MODE">enumEPS_OPERATING_MODE</a></font><LI>
+<font face="Verdana" style="font-size: 9pt">
+<a href="epsonfp.html#enumEPS_PROMO_TYPE">enumEPS_PROMO_TYPE</a></font></UL>
+
+
+<!-------------------------------- ELENCO EVENTI ----------------------------->
+
+<P class=Title2> &nbsp;</P>
+<P class=Title2> Events </P>
+<P>
+<UL class=Normal>
+	<LI><A HREF="epsonfp.html#FPError" TARGET=Main>FPError</A></UL>
+
+<P class=Title2> &nbsp;</P>
+<P class=Title2> Tables</P>
+<P>
+<UL class=Normal>
+	<LI><a TARGET="Main" href="epsonfp.html#Positive Return Value Table">
+	Positive Return Value</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Erroneous Return Values Table">Erroneous 
+	Return Values</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Printer Errors Table">Printer Errors</a><LI>
+	<a TARGET="Main" href="epsonfp.html#DailyHistorical Totalisers Table">Daily/Historical Totalisers Table</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Enumerators">Enumerators</a><LI>
+	<a TARGET="Main" href="epsonfp.html#Obsolete Enumerators">Obsolete 
+	Enumerators</a></UL>
+
+</BODY>
+</HTML>
